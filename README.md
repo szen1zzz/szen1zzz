@@ -11,9 +11,9 @@
 
 ## Profile
 
-I build practical tools for Linux, browser privacy, and local network visibility. My interests include understandable systems, readable interfaces, and software that can be inspected and operated locally.
+I build practical Linux applications for terminal interfaces, audio visualization, media controls, and local system diagnostics. My interests include understandable systems, readable interfaces, and software that can be inspected and operated locally.
 
-My current environment is Arch Linux. I develop through practical projects, testing, and iteration.
+My current environment is Arch Linux with BlackArch tools and Fluxbox. I develop through practical projects, testing, and iteration.
 
 ## Languages and web technologies
 
@@ -32,8 +32,7 @@ These technologies are used in my projects. Their inclusion does not indicate a 
 <p>
   <img src="https://img.shields.io/badge/Linux-111111?style=flat&amp;logo=linux&amp;logoColor=cccccc" alt="Linux" />
   <img src="https://img.shields.io/badge/Git-111111?style=flat&amp;logo=git&amp;logoColor=cccccc" alt="Git" />
-  <img src="https://img.shields.io/badge/Firefox-111111?style=flat&amp;logo=firefoxbrowser&amp;logoColor=cccccc" alt="Firefox" />
-  <img src="https://img.shields.io/badge/AdGuard_Home-111111?style=flat&amp;logo=adguard&amp;logoColor=cccccc" alt="AdGuard Home" />
+  <img src="https://img.shields.io/badge/LibreWolf-111111?style=flat&amp;logo=librewolf&amp;logoColor=cccccc" alt="LibreWolf" />
 </p>
 
 ## Selected work
@@ -42,9 +41,9 @@ These technologies are used in my projects. Their inclusion does not indicate a 
 | :--- | :--- | :--- |
 | [LinuxFIX](https://github.com/szen1zzz/LinuxFIX) | Mobile Linux troubleshooting with local error matching and optional Ollama analysis | Public repository |
 | [linuxfix config](https://github.com/szen1zzz/linuxfix-config) | Public configuration for LinuxFIX | Public repository |
-| Veyra Guard | Browser protection based on the uBlock Origin engine, with a custom interface | In development |
-| Veyra Panel | A local dashboard for DNS activity, device aliases, and connection visibility | In development |
 | [Spotify Block Lyrics](https://github.com/szen1zzz/spotify-block-lyrics) | Individual words rendered as adaptive block lettering, synchronized with local Spotify playback | Public repository |
+| [Spectrum Desk](https://github.com/szen1zzz/spectrum-desk) | Terminal audio visualization, a ten band equalizer, and saved appearance settings | Beta 0.1.0 |
+| [Media Deck](https://github.com/szen1zzz/media-deck) | Pinned media controls with cover artwork, playback information, and adjustable appearance | Beta 0.1.0 |
 
 ## Areas of interest
 
@@ -52,7 +51,7 @@ These technologies are used in my projects. Their inclusion does not indicate a 
 | :--- | :--- |
 | Linux | System configuration, terminal tools, and desktop environments |
 | Networks | DNS activity, local services, and understandable diagnostics |
-| Browser privacy | Request filtering, cosmetic filtering, and usable controls |
+| Audio applications | Playback visualization, local processing, and desktop media controls |
 | Interfaces | Clear typography, purposeful graphics, and readable information |
 | Open source | Reproducible installation, documentation, and upstream attribution |
 
@@ -66,7 +65,5 @@ These technologies are used in my projects. Their inclusion does not indicate a 
 <sub>Activity cards reflect public repository data. Language distribution does not measure proficiency. External card services may be unavailable. The profile counter records requests rather than verified unique visitors.</sub>
 
 ## Attribution
-
-Veyra Guard builds on [uBlock Origin](https://github.com/gorhill/uBlock), maintained by Raymond Hill and contributors. Veyra Panel uses [AdGuard Home](https://github.com/AdguardTeam/AdGuardHome) for DNS information.
 
 Badges are provided by Shields.io and Komarev. Activity cards are provided by GitHub Readme Stats. These external services receive requests when their images are loaded.
